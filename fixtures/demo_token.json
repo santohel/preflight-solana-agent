@@ -1,0 +1,132 @@
+{
+  "_comment": "DEMO DATA ONLY. Invented fixture values shaped like CoinGecko Onchain / GeckoTerminal JSON:API responses, for offline UI demos and unit tests. Never present as live market data.",
+  "info": {
+    "data": {
+      "attributes": {
+        "freeze_authority": "no",
+        "gt_score": 82.5,
+        "holders": {
+          "count": 15420,
+          "distribution_percentage": {
+            "11_20": "9.0",
+            "21_40": "11.0",
+            "rest": "61.5",
+            "top_10": "18.5"
+          }
+        },
+        "is_honeypot": "no",
+        "mint_authority": "no",
+        "name": "Demo Token",
+        "symbol": "DEMO"
+      },
+      "id": "solana_DEMO1111111111111111111111111111111111111",
+      "type": "token_info"
+    }
+  },
+  "onchain": {
+    "decimals": 6,
+    "freeze_authority": null,
+    "largest_accounts_count": 20,
+    "largest_accounts_pct": 41.2,
+    "mint_authority": null,
+    "rpc_ok": true,
+    "source": "DEMO DATA fixture (not live)",
+    "supply_raw": "1000000000000000"
+  },
+  "token": {
+    "data": {
+      "attributes": {
+        "decimals": 6,
+        "fdv_usd": "12300000",
+        "market_cap_usd": "9800000",
+        "name": "Demo Token",
+        "price_usd": "0.0123",
+        "symbol": "DEMO",
+        "total_reserve_in_usd": "850000",
+        "volume_usd": {
+          "h24": "420000"
+        }
+      },
+      "id": "solana_DEMO1111111111111111111111111111111111111",
+      "type": "token"
+    },
+    "included": [
+      {
+        "attributes": {
+          "address": "DEMOPOOL111111111111111111111111111111111",
+          "name": "DEMO / SOL",
+          "pool_created_at": "2026-01-15T00:00:00Z",
+          "price_change_percentage": {
+            "h24": "2.4"
+          },
+          "reserve_in_usd": "600000",
+          "transactions": {
+            "h24": {
+              "buyers": 800,
+              "buys": 1200,
+              "sellers": 720,
+              "sells": 1050
+            }
+          },
+          "volume_usd": {
+            "h24": "380000"
+          }
+        },
+        "id": "solana_DEMOPOOL111111111111111111111111111111111",
+        "type": "pool",
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_DEMO1111111111111111111111111111111111111",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          }
+        }
+      },
+      {
+        "attributes": {
+          "address": "DEMOPOOL222222222222222222222222222222222",
+          "name": "DEMO / USDC",
+          "pool_created_at": "2026-02-01T00:00:00Z",
+          "price_change_percentage": {
+            "h24": "2.1"
+          },
+          "reserve_in_usd": "250000",
+          "transactions": {
+            "h24": {
+              "buyers": 150,
+              "buys": 200,
+              "sellers": 140,
+              "sells": 180
+            }
+          },
+          "volume_usd": {
+            "h24": "40000"
+          }
+        },
+        "id": "solana_DEMOPOOL222222222222222222222222222222222",
+        "type": "pool",
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_DEMO1111111111111111111111111111111111111",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+              "type": "token"
+            }
+          }
+        }
+      }
+    ]
+  }
+}
