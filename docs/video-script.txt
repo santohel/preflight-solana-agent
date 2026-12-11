@@ -1,0 +1,19 @@
+Preflight demo video narration (English, no face, target under 3 minutes)
+
+[1 Problem]
+Most Solana token losses are checks nobody ran before the swap: thin liquidity, a live mint authority, a honeypot, a fake pool. Preflight is a pre-trade safety agent that runs those checks in seconds, and shows its evidence for every number. Give it a token mint and your planned trade size. It answers one question: should you trade this, at this size, right now?
+
+[2 Live check: BONK, one thousand dollars]
+This is a live check on BONK, for a one thousand dollar trade. The verdict is caution, seventy out of one hundred. Eleven checks cover price impact, liquidity depth and concentration, pool age, honeypot flag, G T Score, holder concentration, and buy and sell flow. Every figure is labelled with its source: read from a CoinGecko onchain endpoint, executed against Solana, or assumed, with the formula shown. Missing data stays unknown. Nothing is invented.
+
+[3 Authority cross-check]
+The check I trust most is the authority cross-check. CoinGecko reports the mint and freeze authority, and Preflight verifies that claim directly against the live Solana mint account. For BONK, both are revoked, on chain. If the aggregator and the chain ever disagree, that is an automatic no-go. Trust the chain, not the dashboard.
+
+[4 Trade-size sensitivity: BONK, five hundred thousand dollars, live]
+Now the same token, but a five hundred thousand dollar trade, checked live just now. Estimated price impact jumps to about eighty-four percent, the impact check fails, and the verdict flips to no-go, fifty out of one hundred. The verdict is about your trade, not just the token. A safe token can still be an unsafe trade.
+
+[5 Agent watch mode, demo data]
+And it keeps working after you walk away. Add a mint to the watchlist, and the agent re-checks it on an interval, alerting when the verdict changes or liquidity drops. This run uses demo data, labelled as such. With a CoinGecko Analyst key, holder concentration uses precise top-holder data.
+
+[6 Close]
+Preflight is Python standard library only. Clone it and run it, zero installs. It works keyless, and better with a CoinGecko A P I key. Data by CoinGecko. Check before you swap.
