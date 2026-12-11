@@ -1,6 +1,0 @@
-git init -b main
-git add .
-git status
-git commit -m "Preflight: Solana pre-trade safety agent (CoinGecko x on-chain cross-check)"
-git remote add origin https://github.com/santohel/preflight-solana-agent.git
-git push -u origin main
