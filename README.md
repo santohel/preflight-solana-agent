@@ -78,7 +78,7 @@ liquidity drops past a threshold.
 ## Quick start (3 steps, Python 3 stdlib only — nothing to install)
 
 ```bash
-git clone <this-repo> && cd superteam-coingecko-agent
+git clone https://github.com/santohel/preflight-solana-agent.git && cd preflight-solana-agent
 
 # 1. Web UI (works immediately, keyless fallback — see below)
 python3 -m preflight serve            # http://127.0.0.1:8000
